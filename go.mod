@@ -2,7 +2,7 @@ module github.com/taylormonacelli/coalfoot
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/taylormonacelli/forestfish v0.0.10
